@@ -1,0 +1,17 @@
+{
+  "name": "smtg",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "pnpm@10.28.0",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter @smtg/shared build && pnpm --parallel --filter @smtg/extension --filter @smtg/backend dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

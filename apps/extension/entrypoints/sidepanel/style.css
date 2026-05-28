@@ -1,0 +1,311 @@
+@import '../../src/sidebar/styles/design-tokens.css';
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-width: 320px;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+.sidebar-shell {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
+  width: 100%;
+  min-width: 320px;
+  max-width: 420px;
+  height: 100vh;
+  margin: 0 auto;
+  background: var(--color-bg);
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: 56px;
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface-deep);
+}
+
+.header-title-block {
+  min-width: 0;
+}
+
+.sidebar-header h1 {
+  margin: 0;
+  overflow: hidden;
+  color: var(--color-text);
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: 0;
+  line-height: 1.25;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sidebar-header p,
+.config-note {
+  margin: var(--space-1) 0 0;
+  overflow: hidden;
+  color: var(--color-text-subtle);
+  font-size: 11px;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.build-pill {
+  flex: 0 0 auto;
+  max-width: 88px;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  padding: 2px 7px;
+  color: var(--color-text-muted);
+  font-size: 11px;
+  line-height: 1.4;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.transcript {
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
+  gap: var(--space-3);
+  overflow-y: auto;
+  padding: var(--space-4);
+  background: var(--color-bg);
+}
+
+.message {
+  max-width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.message p {
+  margin: 0;
+  color: inherit;
+  font-size: 13px;
+  letter-spacing: 0;
+  line-height: 1.45;
+}
+
+.message-user {
+  align-self: flex-end;
+  max-width: 88%;
+  border-color: var(--color-teal-surface);
+  background: var(--color-teal-surface);
+}
+
+.message-assistant {
+  background: var(--color-surface-raised);
+}
+
+.message-failure {
+  border-color: rgb(240 107 107 / 42%);
+  color: var(--color-danger);
+}
+
+.citation-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.citation-item {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.citation-chip {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  border: 1px solid var(--color-amber);
+  border-radius: 4px;
+  padding: 3px 8px;
+  background: var(--color-amber-surface);
+  color: var(--color-amber);
+  cursor: pointer;
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.citation-panel {
+  margin-top: var(--space-2);
+  border: 1px solid rgb(217 184 120 / 36%);
+  border-left: 3px solid var(--color-amber);
+  border-radius: 6px;
+  padding: var(--space-2);
+  background: var(--color-surface);
+}
+
+.citation-panel div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: baseline;
+  color: var(--color-amber);
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.citation-panel span {
+  color: var(--color-text-subtle);
+}
+
+.citation-panel p {
+  margin-top: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
+.progress-row,
+.blocking-state {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+  background: var(--color-surface);
+}
+
+.progress-row {
+  color: var(--color-text-muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.blocking-state {
+  border-color: rgb(229 163 107 / 46%);
+  background: var(--color-warning-surface);
+  color: var(--color-warning);
+}
+
+.blocking-state h2 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+
+.blocking-state p {
+  margin: var(--space-2) 0 0;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.blocking-state button {
+  min-height: 32px;
+  margin-top: var(--space-3);
+  border: 1px solid rgb(229 163 107 / 62%);
+  border-radius: 6px;
+  padding: 0 var(--space-3);
+  background: transparent;
+  color: var(--color-warning);
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.disclaimer {
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-warning-surface);
+  color: var(--color-warning);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.composer {
+  padding: var(--space-3) var(--space-4) var(--space-4);
+  background: var(--color-surface-deep);
+}
+
+.composer label {
+  display: block;
+  margin-bottom: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: 12px;
+  line-height: 1.3;
+}
+
+.composer-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-2);
+  align-items: end;
+}
+
+.composer textarea {
+  width: 100%;
+  min-height: 44px;
+  max-height: 120px;
+  resize: vertical;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius);
+  padding: 9px 10px;
+  outline: none;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.composer textarea:focus {
+  border-color: var(--color-teal);
+  box-shadow: var(--shadow-focus);
+}
+
+.composer textarea:disabled {
+  cursor: not-allowed;
+  opacity: 0.66;
+}
+
+.composer button {
+  min-width: 58px;
+  min-height: 44px;
+  border: 1px solid var(--color-teal);
+  border-radius: var(--radius);
+  padding: 0 var(--space-3);
+  background: var(--color-teal);
+  color: #0d0f12;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.composer button:disabled {
+  cursor: not-allowed;
+  opacity: 0.54;
+}
+
+.composer button:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus);
+}

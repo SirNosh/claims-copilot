@@ -1,0 +1,80 @@
+{
+  "corpus_index_version": "mock-local-2026-05-28",
+  "policies": [
+    {
+      "policy_id": "POL-DEMO-100",
+      "doc_id": "auto-policy-demo-100",
+      "source_title": "Demo Personal Auto Policy",
+      "chunks": [
+        {
+          "chunk_id": "demo-covered-losses-001",
+          "section_id": "Covered Losses",
+          "keywords": ["coverage", "covered loss", "collision", "accident", "damage", "insured vehicle"],
+          "text": "The policy covers direct accidental physical damage to the insured vehicle when the loss is caused by collision, upset, theft, fire, vandalism, windstorm, hail, flood, or contact with an animal. Coverage is subject to the applicable deductible, exclusions, conditions, and limits shown in the declarations."
+        },
+        {
+          "chunk_id": "demo-rental-reimbursement-001",
+          "section_id": "Rental Reimbursement",
+          "keywords": ["rental", "reimbursement", "temporary transportation", "repair", "covered loss"],
+          "text": "Rental reimbursement applies when a covered loss leaves the insured vehicle temporarily unavailable during repair or replacement. The insurer will reimburse reasonable temporary transportation expenses up to the daily and total limits shown in the declarations. Rental reimbursement does not apply when the vehicle is unavailable for maintenance, wear and tear, or an uncovered loss."
+        },
+        {
+          "chunk_id": "demo-towing-roadside-001",
+          "section_id": "Towing and Roadside Assistance",
+          "keywords": ["towing", "roadside", "disablement", "labor", "jump start", "lockout"],
+          "text": "If towing and roadside assistance is shown in the declarations, the policy pays reasonable towing and roadside labor costs when the insured vehicle is disabled. Covered roadside services may include towing to the nearest qualified repair facility, battery jump start, tire change, lockout assistance, and emergency fuel delivery, subject to the stated limit."
+        },
+        {
+          "chunk_id": "demo-exclusions-001",
+          "section_id": "Exclusions",
+          "keywords": ["exclusion", "excluded", "intentional", "racing", "business use", "wear and tear"],
+          "text": "The policy does not cover loss caused intentionally by or at the direction of an insured, loss arising from organized racing or speed contests, mechanical breakdown, wear and tear, freezing, or use of the insured vehicle as a public or livery conveyance unless that use is specifically endorsed."
+        },
+        {
+          "chunk_id": "demo-duties-after-loss-001",
+          "section_id": "Duties After Loss",
+          "keywords": ["duties", "claim", "notice", "cooperate", "inspection", "proof"],
+          "text": "After a loss, the insured must give prompt notice of how, when, and where the loss occurred, protect the vehicle from further damage, cooperate with the investigation, allow inspection of the damaged property, and provide records or proof of loss when reasonably requested."
+        }
+      ]
+    },
+    {
+      "policy_id": "POL-100",
+      "doc_id": "auto-policy-100",
+      "source_title": "Sample Auto Policy 100",
+      "chunks": [
+        {
+          "chunk_id": "pol100-covered-losses-001",
+          "section_id": "Covered Losses",
+          "keywords": ["coverage", "covered loss", "collision", "accident", "damage"],
+          "text": "This policy covers direct accidental damage to the covered auto caused by collision or other listed perils, subject to the declarations, deductible, exclusions, and policy conditions."
+        },
+        {
+          "chunk_id": "pol100-rental-001",
+          "section_id": "Rental Reimbursement",
+          "keywords": ["rental", "reimbursement", "temporary transportation"],
+          "text": "Temporary transportation expense is reimbursed only when rental reimbursement coverage appears in the declarations and the covered auto is withdrawn from use because of a covered loss."
+        }
+      ]
+    },
+    {
+      "policy_id": "POL-200",
+      "doc_id": "auto-policy-200",
+      "source_title": "Sample Auto Policy 200",
+      "chunks": [
+        {
+          "chunk_id": "pol200-covered-losses-001",
+          "section_id": "Covered Losses",
+          "keywords": ["coverage", "covered loss", "collision", "comprehensive", "damage"],
+          "text": "Covered losses include direct accidental physical damage to the insured vehicle by collision or comprehensive causes of loss, subject to all listed exclusions and limits."
+        },
+        {
+          "chunk_id": "pol200-exclusions-001",
+          "section_id": "Exclusions",
+          "keywords": ["exclusion", "wear and tear", "mechanical breakdown", "racing"],
+          "text": "No coverage applies for mechanical breakdown, wear and tear, intentional loss, or vehicle use in racing or speed contests."
+        }
+      ]
+    }
+  ]
+}
